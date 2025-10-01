@@ -1,0 +1,8 @@
++====================+===================+=================================================================+
+| Launch Setup Clock | Launch Hold Clock | Pin                                                             |
++====================+===================+=================================================================+
+| sys_clk_100MHz     | sys_clk_100MHz    | design_1_i/smc_axi4lite_wrapper_0/inst/smc_inst/u_out_reg[16]/D |
+| sys_clk_100MHz     | sys_clk_100MHz    | design_1_i/smc_axi4lite_wrapper_0/inst/smc_inst/u_out_reg[15]/D |
+| sys_clk_100MHz     | sys_clk_100MHz    | design_1_i/smc_axi4lite_wrapper_0/inst/smc_inst/u_out_reg[2]/D  |
+| sys_clk_100MHz     | sys_clk_100MHz    | design_1_i/smc_axi4lite_wrapper_0/inst/smc_inst/u_out_reg[3]/D  |
++--------------------+-------------------+-----------------------------------------------------------------+

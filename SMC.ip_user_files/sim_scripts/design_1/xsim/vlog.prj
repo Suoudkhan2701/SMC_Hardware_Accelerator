@@ -1,0 +1,14 @@
+verilog xil_defaultlib --include "../../../../SMC.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../SMC.gen/sources_1/bd/design_1/ipshared/3cbc" \
+"../../../bd/design_1/ipshared/91f2/src/smc_controller.v" \
+"../../../bd/design_1/ipshared/91f2/src/smc_axi4lite_wrapper.v" \
+"../../../bd/design_1/ip/design_1_smc_axi4lite_wrapper_0_0/sim/design_1_smc_axi4lite_wrapper_0_0.v" \
+"../../../bd/design_1/ip/design_1_axi_interconnect_0_imp_xbar_0/sim/design_1_axi_interconnect_0_imp_xbar_0.v" \
+"../../../bd/design_1/ip/design_1_clk_wiz_1/design_1_clk_wiz_1_clk_wiz.v" \
+"../../../bd/design_1/ip/design_1_clk_wiz_1/design_1_clk_wiz_1.v" \
+"../../../bd/design_1/ip/design_1_lmb_bram_1/sim/design_1_lmb_bram_1.v" \
+"../../../bd/design_1/sim/design_1.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
